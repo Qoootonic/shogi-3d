@@ -5,7 +5,7 @@
 同じコードを Electron で包んだ **Windows版（インストーラー）** もあります。
 
 - Web版: `docs/index.html`（GitHub Pages で公開する手順は下記）
-- Windows版: [最新リリースから `shogi-3d-Setup.exe` をダウンロード](https://github.com/kimu22734121-byte/shogi-3d/releases/latest/download/shogi-3d-Setup.exe)
+- Windows版: [最新リリースから `shogi-3d-Setup.exe` をダウンロード](https://github.com/Qoootonic/shogi-3d/releases/latest/download/shogi-3d-Setup.exe)
 
 ## 遊び方
 

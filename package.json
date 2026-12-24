@@ -12,14 +12,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kimu22734121-byte/shogi-3d.git"
+    "url": "git+https://github.com/Qoootonic/shogi-3d.git"
   },
   "author": "shogi-3d",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/kimu22734121-byte/shogi-3d/issues"
+    "url": "https://github.com/Qoootonic/shogi-3d/issues"
   },
-  "homepage": "https://github.com/kimu22734121-byte/shogi-3d#readme",
+  "homepage": "https://github.com/Qoootonic/shogi-3d#readme",
   "devDependencies": {
     "electron": "^45.8.0",
     "electron-builder": "^26.18.0",
